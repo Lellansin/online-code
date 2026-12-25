@@ -1,5 +1,7 @@
 # 在线代码编辑
 
+> 配套教程：[C语言入门教程 · lellansin.dev](https://lellansin.dev/tutorials/)
+
 这是一个用于在线学习编写 C 语言的项目。
 
 ## TODO list
